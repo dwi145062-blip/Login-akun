@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Member Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <div class="login-container" id="loginBox">
+    <h1>Member Login</h1>
+
+    <div class="input-group">
+      <label>Username</label>
+      <input type="text" id="loginUsername" placeholder="Masukkan username">
+    </div>
+
+    <div class="input-group">
+      <label>Password</label>
+      <div class="pass-box">
+  <input type="password" id="loginPassword" placeholder="Masukkan password">
+  <span class="eye" onclick="togglePassword('loginPassword')">👁️</span>
+</div>
+    </div>
+
+    <button onclick="login()">LOGIN</button>
+
+    <p class="link" onclick="showRegister()">Belum punya akun? Daftar</p>
+
+    <p id="loginMsg"></p>
+  </div>
+
+
+  <!-- REGISTER -->
+  <div class="login-container" id="registerBox" style="display:none;">
+    <h1>Daftar Akun</h1>
+
+    <div class="input-group">
+      <label>Nama Lengkap</label>
+      <input type="text" id="regNama" placeholder="Masukkan nama lengkap">
+    </div>
+
+    <div class="input-group">
+      <label>Username</label>
+      <input type="text" id="regUsername" placeholder="Buat username">
+    </div>
+
+    <div class="input-group">
+      <label>Email</label>
+      <input type="email" id="regEmail" placeholder="Masukkan email">
+    </div>
+
+    <div class="input-group">
+      <label>Password</label>
+      <div class="pass-box">
+  <input type="password" id="regPassword" placeholder="Buat password">
+  <span class="eye" onclick="togglePassword('regPassword')">👁️</span>
+</div>
+      <input type="password" id="regPassword" placeholder="Buat password">
+    </div>
+
+    <button onclick="register()">DAFTAR</button>
+
+    <p class="link" onclick="showLogin()">Sudah punya akun? Login</p>
+
+    <p id="regMsg"></p>
+  </div>
+
+
+  <!-- DASHBOARD -->
+  <div class="dashboard" id="dashboardBox">
+    <h1>Selamat Datang 🎉</h1>
+    <p>Anda login sebagai:</p>
+
+    <div class="user-info">
+      <div id="userDisplay"></div>
+    </div>
+
+    <button class="adminBtn" id="btnUsers" onclick="showAllUsers()">LIHAT SEMUA USER</button>
+
+<div class="user-list" id="allUsersBox"></div>
+
+<button class="logout" onclick="logout()">LOGOUT</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
